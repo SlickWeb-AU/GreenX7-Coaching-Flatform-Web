@@ -2,7 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 
-import { COVER_PILLS, PRESENTATION_TOTAL_SLIDES, DIMENSION_CARDS } from '@/constants/presentation';
+import { COVER_PILLS, PRESENTATION_TOTAL_SLIDES } from '@/constants/presentation';
 import { usePresentationNav } from '@/lib/presentation-nav';
 import { cn } from '@/lib/utils';
 
@@ -60,11 +60,7 @@ export function DeckShell({
   // khi chuyển tới, nên trước đây ảnh slide cuối mới bắt đầu tải lúc người trình
   // bày bấm sang — chữ hiện trước, ảnh hiện sau.
   useEffect(() => {
-    const sources = [
-      ...COVER_PILLS.map((p) => p.src),
-      ...DIMENSION_CARDS.map((a) => a.src),
-      '/images/Northern-Rivers_Wolllunbin.webp',
-    ];
+    const sources = [...COVER_PILLS.map((p) => p.src), '/images/Northern-Rivers_Wolllunbin.webp'];
     for (const src of sources) {
       const img = new window.Image();
       img.decoding = 'async';
