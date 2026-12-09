@@ -4,6 +4,7 @@ export * from './PresentationControls';
 export * from './PresentationMobileWarning';
 export * from './StaticSlide';
 export * from './DimensionRadialOrbit';
+export * from './DimensionCard';
 export * from './DimensionCardsGrid';
 export * from './PresentationContext';
 export * from './slides';

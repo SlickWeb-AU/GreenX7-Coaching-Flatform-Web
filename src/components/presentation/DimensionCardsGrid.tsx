@@ -1,26 +1,12 @@
-import Image from 'next/image';
-import { DIMENSION_CARDS } from '@/constants/presentation';
+import { DimensionCard } from '@/components/presentation/DimensionCard';
+import { ORBIT_ITEMS } from '@/constants/presentation';
 import { cn } from '@/lib/utils';
 
 export function DimensionCardsGrid({ className }: { className?: string }) {
   return (
-    <div className={cn('grid w-[708px] flex-shrink-0 grid-cols-4 gap-[8px]', className)}>
-      {DIMENSION_CARDS.map((card) => (
-        <div
-          key={card.label}
-          className="relative h-[240px] w-full overflow-hidden rounded-2xl shadow-lg transition-transform hover:scale-105"
-        >
-          <Image
-            src={card.src}
-            alt={card.label}
-            fill
-            unoptimized
-            sizes="171px"
-            className="object-cover"
-            priority
-          />
-          <span className="sr-only">{card.label}</span>
-        </div>
+    <div className={cn('grid w-[708px] flex-shrink-0 grid-cols-4 gap-2', className)}>
+      {ORBIT_ITEMS.map((item) => (
+        <DimensionCard key={item.key} area={item.key} label={item.label} />
       ))}
     </div>
   );
