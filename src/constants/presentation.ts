@@ -10,19 +10,19 @@ export const PRESENTATION_TITLE_SUFFIX = 'Monthly Coaching Check-in';
 
 export const COVER_PILLS = [
   {
-    src: '/images/cover-pill-office.webp',
+    src: '/images/cover-pill-office.jpg',
     alt: 'Office team meeting',
     img: '-scale-x-100 object-cover object-[51%_20%]',
     pad: 'pt-[52px]',
   },
   {
-    src: '/images/cover-pill-remote.webp',
+    src: '/images/cover-pill-remote.jpg',
     alt: 'Remote work',
     img: 'object-cover object-[65%_30%]',
     pad: 'pt-28',
   },
   {
-    src: '/images/cover-pill-surfing.webp',
+    src: '/images/cover-pill-surfing.jpg',
     alt: 'Lifestyle thriving',
     img: 'object-cover object-[55%_35%]',
     pad: '',
