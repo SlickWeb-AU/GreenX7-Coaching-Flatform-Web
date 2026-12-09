@@ -29,17 +29,6 @@ export const COVER_PILLS = [
   },
 ] as const;
 
-export const DIMENSION_CARDS = [
-  { label: 'Purpose', src: '/images/GreenX_Areas_Purpose.png' },
-  { label: 'Sleep', src: '/images/GreenX_Areas_Sleep.png' },
-  { label: 'Physical Health', src: '/images/GreenX_Areas_Physical-Health.png' },
-  { label: 'Nutrition', src: '/images/GreenX_Areas_Nutrition.png' },
-  { label: 'Mindset', src: '/images/GreenX_Areas_Mindset.png' },
-  { label: 'Fun', src: '/images/GreenX_Areas_Fun.png' },
-  { label: 'Relationships', src: '/images/GreenX_Areas_Relationships.png' },
-  { label: 'Friendships', src: '/images/GreenX_Areas_Friendship.png' },
-] as const;
-
 export const DIMENSION_ORBIT_LABELS: Record<string, string> = {
   Physical: 'Physical Health',
 };
