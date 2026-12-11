@@ -60,7 +60,7 @@ export function DeckShell({
   // khi chuyển tới, nên trước đây ảnh slide cuối mới bắt đầu tải lúc người trình
   // bày bấm sang — chữ hiện trước, ảnh hiện sau.
   useEffect(() => {
-    const sources = [...COVER_PILLS.map((p) => p.src), '/images/Northern-Rivers_Wolllunbin.webp'];
+    const sources = [...COVER_PILLS.map((p) => p.src), '/images/Northern-Rivers_Wolllunbin.png'];
     for (const src of sources) {
       const img = new window.Image();
       img.decoding = 'async';

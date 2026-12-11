@@ -28,7 +28,7 @@ export function ClosingSlide({
     >
       <div className="absolute inset-0 z-0">
         <Image
-          src="/images/Northern-Rivers_Wolllunbin.webp"
+          src="/images/Northern-Rivers_Wolllunbin.png"
           alt="Northern Rivers Wollumbin"
           fill
           sizes="100vw"
